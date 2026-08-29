@@ -15,12 +15,20 @@ import {
 	ShoppingCart,
 	Sparkles,
 	X,
+	type LucideIcon,
 } from "lucide-react";
 import { useState } from "react";
 import { profile } from "@/data/profile";
 import { projects, otherProjects } from "@/data/projects";
 
 const fade = { hidden: { opacity: 0, y: 24 }, show: { opacity: 1, y: 0, transition: { duration: 0.65 } } };
+
+const commerceFeatures: Array<[string, string, LucideIcon]> = [
+	['Commerce', 'Magento / Adobe', ShoppingCart],
+	['Engineering', 'Backend / APIs', Code2],
+	['Discovery', 'Search / Algolia', Search],
+	['Next', 'AI / Automation', BrainCircuit],
+];
 
 export default function Portfolio() {
 	const [menu, setMenu] = useState(false);
@@ -91,13 +99,8 @@ export default function Portfolio() {
 							<span className="text-emerald-300">● CURRENT</span>
 						</div>
 
-						{[
-							['Commerce', 'Magento / Adobe', ShoppingCart],
-							['Engineering', 'Backend / APIs', Code2],
-							['Discovery', 'Search / Algolia', Search],
-							['Next', 'AI / Automation', BrainCircuit],
-						].map(([a, b, I], i) => {
-							const Icon: any = I;
+						{commerceFeatures.map(([a, b, I], i) => {
+							const Icon = I;
 							return (
 								<motion.div key={String(a)} animate={{ x: [0, 4, 0] }} transition={{ repeat: Infinity, duration: 3, delay: i * .2 }} className="mb-3 flex items-center gap-3 rounded-2xl border border-white/8 bg-white/[.025] p-4">
 									<span className="grid h-9 w-9 place-items-center rounded-xl bg-white/5 text-violet-300"><Icon size={16} /></span>
