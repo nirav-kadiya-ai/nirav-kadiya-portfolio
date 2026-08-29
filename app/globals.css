@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #07070a;
+  --panel: #0d0e13;
+  --text: #f5f7fb;
+  --muted: #9aa1ad;
+  --line: rgba(255,255,255,.09);
+  --accent: #a78bfa;
+  --accent2: #22d3ee;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 75% 8%, rgba(167,139,250,.14), transparent 28rem),
+    radial-gradient(circle at 10% 35%, rgba(34,211,238,.08), transparent 24rem),
+    var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+}
+::selection { background: rgba(167,139,250,.35); }
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black, transparent 75%);
+}
+.glass { background: rgba(13,14,19,.72); border: 1px solid var(--line); backdrop-filter: blur(18px); }
+.gradient-text {
+  background: linear-gradient(100deg, #fff 10%, #c4b5fd 52%, #67e8f9 92%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.glow { box-shadow: 0 0 80px rgba(167,139,250,.12); }
