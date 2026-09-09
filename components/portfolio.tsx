@@ -198,7 +198,7 @@ export default function Portfolio() {
 							<div className="text-xs text-zinc-600">JUL 2025 — FEB 2026</div>
 							<h3 className="mt-2 text-xl font-semibold">Iksula Services Pvt. Ltd.</h3>
 							<p className="mt-1 text-sm text-zinc-500">Tech Lead · Magento</p>
-							<p className="mt-4 max-w-2xl text-sm leading-6 text-zinc-400">Client communication, technical delivery, e-commerce enhancements, production issue resolution, code quality and team training.</p>
+							<p className="mt-4 max-w-2xl text-sm leading-6 text-zinc-400">Client collaboration, technical execution, e-commerce enhancements, production issue management, coding standards, and team mentoring.</p>
 						</div>
 
 						<div className="relative pb-12">
@@ -206,7 +206,7 @@ export default function Portfolio() {
 							<div className="text-xs text-zinc-600">AUG 2021 — JUL 2025</div>
 							<h3 className="mt-2 text-xl font-semibold">Tech Mahindra</h3>
 							<p className="mt-1 text-sm text-zinc-500">Sr. Software Engineer · Magento</p>
-							<p className="mt-4 max-w-2xl text-sm leading-6 text-zinc-400">Client communication, technical delivery, e-commerce enhancements, production issue resolution, code quality and team training.</p>
+							<p className="mt-4 max-w-2xl text-sm leading-6 text-zinc-400">Client engagement, technical solutions, e-commerce improvements, production issue resolution, code quality assurance, and team knowledge sharing.</p>
 						</div>
 
 						<div>
