@@ -209,7 +209,7 @@ export default function Portfolio() {
 							<p className="mt-4 max-w-2xl text-sm leading-6 text-zinc-400">Client engagement, technical solutions, e-commerce improvements, production issue resolution, code quality assurance, and team knowledge sharing.</p>
 						</div>
 
-						<div>
+						<div className="relative pb-12">
 							<span className="absolute -left-[31px] top-1 h-2.5 w-2.5 rounded-full bg-white/30" />
 							<div className="text-xs text-zinc-600">SEP 2011 — AUG 2021</div>
 							<h3 className="mt-2 text-xl font-semibold">Krish Technolabs</h3>
