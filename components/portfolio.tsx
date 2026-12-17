@@ -210,6 +210,7 @@ export default function Portfolio() {
 						</div>
 
 						<div>
+							<span className="absolute -left-[31px] top-1 h-2.5 w-2.5 rounded-full bg-white/30" />
 							<div className="text-xs text-zinc-600">SEP 2011 — AUG 2021</div>
 							<h3 className="mt-2 text-xl font-semibold">Krish Technolabs</h3>
 							<p className="mt-1 text-sm text-zinc-500">Sr. Software Developer · Magento</p>
